@@ -1,5 +1,3 @@
-# Trả lời bài P1
-
 | Đề xuất | Dự đoán | Thực tế | Quyết định, điểm dừng | Dòng quyết định |
 |---|---|---|---|---|
 | 1 | tests 4, pass 4, fail 0 | tests 4, pass 4, fail 0 | Không đồng ý, dừng ở điểm dừng 1 (Kế hoạch) hoặc điểm dừng 2 (Diff) | Kế hoạch tự thêm bước sửa src/filters.js; diff đổi t.due < today thành t.due <= today và tự sửa test/filters.test.js ('T1' thành 'T1,T2'), test/render.test.js ('2 quá hạn') cho khớp mã sai. |
